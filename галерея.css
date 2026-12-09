@@ -1,0 +1,314 @@
+body{
+    margin:0;
+    min-height:100vh;
+    display:column;
+    justify-content:center;
+    align-items:center;
+    background-image:url('стенкаа.png');
+    background-size: cover;
+    background-position:center;
+    background-repeat:no-repeat;
+
+    overflow-x:hidden;
+}
+header{
+    text-align:center;
+    color:#fff;
+    background-color:#b2a992;
+    z-index:16;
+    width:100%;
+    height: auto;
+    box-sizing: border-box;
+    top:0;
+    left:0;
+     font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+     
+}
+.kamish{
+right:60px;
+position:absolute;
+top:30px;
+z-index:20;
+cursor:pointer;
+background:none;
+border:none;
+color:#fff;
+ font-size:20px;
+   font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+ 
+
+}
+
+.shisha{
+    border:none;
+    background-image:url(фонрыбки.jpg);
+    background-repeat:no-repeat;
+    background-size: cover;
+    max-width:700px;
+    height: 370px;
+    cursor:default;
+border-radius:40px;
+padding:25px;
+width:85vw;
+max-height:80vh;
+overflow-y:none;
+  position:relative;
+
+}
+.shisha h1{
+    color:#f6ff74;
+ 
+
+  font-family: "Caveat", cursive;
+  font-optical-sizing: auto;
+  font-weight: 15px;
+  font-style: normal;
+
+
+    
+}
+.shisha span{
+     background-color: #8a4023a1;
+    line-height:1.5;
+     padding:2px 14px;
+        box-decoration-break:clone;
+    -wedkit-box-decoration-break:clone;
+
+}
+.shisha p{
+    color:#f6ff74;
+    Font-size:19px;
+  font-family: "Marck Script", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+
+}
+.shisha img{
+border-radius:20px;
+width:100px;
+height:auto;
+object-fit:cover;
+}
+#lubuemsya{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background-color:#32210fce;
+background-size: cover;
+ background-repeat:no-repeat;
+ backdrop-filter: blur(7px);
+justify-content:center;
+align-items:center;
+display:none;
+z-index:100;
+cursor:pointer;
+
+}
+#lubuemsya img{
+    max-width:90vw;
+    max-height:90vh;
+    object-fit:contain;
+    cursor:zoom-out;
+}
+.mim{
+    position:absolute;
+    top: 10px;
+    right:15px;
+    font-size:28px;
+    cursor:pointer;
+}
+.gagarin{
+    list-style:none;
+    margin:0;
+    padding:0;
+transition: transform 0.4s ease;
+display:flex;
+height: 100%;
+ 
+}
+.gali{
+    width:100%;
+    flex-shrink:0;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-width: 0;
+    overflow:hidden;
+height:100%;
+   
+}
+.gallery{
+    max-width:none;
+    margin: 0 auto;
+    position:relative;
+     transition: width 0.4s ease, height 0.4s ease;
+}
+.viewport{
+    overflow:hidden;
+    position:absolute;
+    top: 21%;
+    bottom:21%;
+    left: 10%;
+    right:10%;
+cursor:zoom-in;
+}
+.gali img{
+    display:block;
+max-width:55vw;
+max-height:40vh;
+    box-sizing: border-box;
+    width:auto;
+    height:auto;
+}
+.bro{
+    position:absolute;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    z-index: 5;
+    pointer-events:none;
+    filter:drop-shadow(0 15px 25px rgba(0, 0, 0, 0.7));
+}
+.listau{
+    position:fixed;
+    background:none;
+    border:none;
+    cursor:pointer;
+    font-size:36px
+}
+button:hover{
+    color:#d4af37;
+    transition: color 0.3s ease;
+}
+#listat{
+    left:20px;
+    top:50%;
+    transform:translateY(-50%);
+    z-index: 16;
+}
+#listat2{
+    right:20px;
+top:50%;
+transform:translateY(-50%);
+z-index:16;
+}
+.ofigeniMuzika{
+        position:fixed;
+    background:none;
+    border:none;
+    cursor:pointer;
+    font-size:36px;
+    top:16px;
+    left:20px;
+    z-index: 20;
+}
+
+.neproidesh{
+    position:relative;
+    bottom: 90px;
+    left:50%;
+ transform:translateX(-50%);
+ max-width: 90vw;
+ max-height:auto;
+ pointer-events:none;
+ z-index: 16;
+ width:87vw;
+  filter:drop-shadow(0 15px 25px rgba(0, 0, 0, 0.7));
+}
+.nagiev{
+   background-color: #ffbd17;
+   border: 2px solid #b37011;
+   padding: 10px 20px;
+   border-radius: 10px;
+   max-width: 80vw;
+   text-align: center;
+   margin:12px auto 0;
+   position:relative;
+   z-index:8;
+   width: fit-content;
+   filter:drop-shadow(0 15px 25px rgba(0, 0, 0, 0.7));
+}
+.nagiev h3{
+    margin: 0 0 5px 0;
+    font-size: 24px;
+    color: #fcddb9;
+  text-shadow:-3px 2px 2px rgba(136, 93, 14, 0.7);
+  font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+
+}
+.nagiev p{
+    margin: 0;
+    font-size: 16px;
+    color: #996822;
+    text-shadow:-2px 2px 4px rgba(156, 88, 6, 0.7);
+ 
+ 
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-style: italic;
+ 
+}
+footer{
+    color:#fff;
+    text-align:center;
+    background-color:#ae956f;
+    width:100%;
+    bottom:0;
+    left:0;
+    box-sizing: border-box;
+}
+footer p,q{
+    margin:0;
+    padding:10px 0;
+       font-family: "Great Vibes", cursive;
+  font-weight: 400;
+  font-style: normal;
+  font-size:23px
+
+}
+ 
+.bimbimbim{
+    width: auto;
+    height:50vw;
+    pointer-events:none;
+    z-index:15;
+    filter:drop-shadow(0 10px 25px rgba(0, 0, 0, 0.7));
+    position:absolute;
+   top:60px;
+  
+
+}
+ .bimbimbim-left{
+    left: 3vw;
+    right:auto;
+}
+ 
+.bimbimbim-right{
+    left:auto;
+    right:3vw;
+    transform:scaleX(-1);
+}
+ .bambambam{
+    width: 70vw;
+    height:20vw;
+    pointer-events:none;
+    z-index:15;
+    filter:drop-shadow(0 10px 25px rgba(0, 0, 0, 0.7));
+    position:absolute;
+   top:60px;
+   transition: width 0.3s ease-in;
+     left:50%;
+    transform:translateX(-50%);
+}
